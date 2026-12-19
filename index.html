@@ -22,7 +22,7 @@
                 <p class="name" style="text-align: center;">
                   Srinivas Kaza
                 </p>
-                <p>I work on <a href="https://starline.google//">Project Starline</a> at Google. My research and engineering interests are related to computer graphics, vision, and ML</a>. Before that, I spent time working at <a href="https://www.isee.ai/">isee.ai</a>. I received both my Masters (MEng) and undergraduate degrees from MIT, with a focus on computer graphics.
+                <p>I work on <a href="https://starline.google/">Project Starline</a> at Google. My research and engineering interests are related to computer graphics, vision, and ML. Before that, I spent time working at <a href="https://www.isee.ai/">isee.ai</a>. I received both my Masters (MEng) and undergraduate degrees from MIT, with a focus on computer graphics.
                 </p>
                 <p style="text-align:center">
                   <a href="mailto:kazasrinivas3@gmail.com">Email</a> &nbsp;/&nbsp;
@@ -49,56 +49,69 @@
 
             <tr>
               <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src="images/scaling_nvs_full_overview.png" alt="clean-usnob" width="250" height="150">
+                <img src="images/nstm.gif" alt="Online Neural Space Time Memory teaser" style="width:250px;height:auto;">
               </td>
-              <td width="75%" valign="middle">  
-                <a href="scaling_nvs.html"><span class="papertitle">Scaling Transformer-Based Novel View Synthesis with Token Disentanglement and Synthetic Data</span></a>
+              <td width="75%" valign="middle">
+                <a href="https://nst-mem.github.io/"><span class="papertitle">Online Neural Space Time Memory for Dynamic Novel View Synthesis</span></a>
                 <br>
-                Nithin Gopalakrishnan Nair*, <strong>Srinivas Kaza</strong>*, Xuan Luo, Vishal M. Patel, Stephen Lombardi, Jungyeon Park
+                <a href="https://scholar.google.com/citations?user=k2pFAJ4AAAAJ&amp;hl=en">Baback Elmieh</a>, Lynn Tsai, <a href="https://sites.google.com/usc.edu/zemanli/">Zeman Li</a>, <strong>Srinivas Kaza</strong>, <a href="https://www.kevinkingo.com/">Tiancheng Sun</a>, <a href="https://gaborcsapo.com/">Gabor Csapo</a>, <a href="https://abehrouz.github.io/">Ali Behrouz</a>, <a href="https://sites.google.com/view/yuandeng/home">Yuan Deng</a>, <a href="https://stephenlombardi.github.io/">Stephen Lombardi</a>, <a href="https://homes.cs.washington.edu/~seitz/">Steven M. Seitz</a>, <a href="https://roxanneluo.github.io/">Xuan Luo</a>
                 <br>
-              <br>
-              <em>ICCV</em>, 2025 &nbsp
-              <br>
-              <p>Large transformer-based models have made significant progress in generalizable novel view synthesis (NVS) from sparse input views, generating novel viewpoints without the need for test-time optimization. However, these models are constrained by the limited diversity of publicly available scene datasets, making most real-world (in-the-wild) scenes out-of-distribution. To overcome this, we incorporate synthetic training data generated from diffusion models, which improves generalization across unseen domains. While synthetic data offers scalability, we identify artifacts introduced during data generation as a key bottleneck affecting reconstruction quality. To address this, we propose a token disentanglement process within the transformer architecture, enhancing feature separation and ensuring more effective learning. This refinement not only improves reconstruction quality over standard transformers but also enables scalable training with synthetic data. As a result, our method outperforms existing models on both in-dataset and cross-dataset evaluations, achieving state-of-the-art results across multiple benchmarks while significantly reducing computational costs.</p>
+                <a href="https://arxiv.org/abs/2607.15271"><em>arXiv</em></a>, 2026
+                <br>
+                <p>Online novel view synthesis from multi-view streaming videos faces a fundamental trade-off: maintaining a persistent, long-horizon memory to reconstruct temporarily occluded regions while operating under strict real-time constraints. While Test-Time Training (TTT) offers a powerful memory mechanism, standard models mandate gradient-based memory updates at every frame to adapt to the changing motion in dynamic scenes. The computational cost of heavy memory updates precludes real-time application and can lead to instability over long contexts. Given that memory updates are more demanding than memory application and video content is largely redundant, we propose to decouple the frequencies of these two processes. Our approach performs periodic memory updates while applying the memory on a per-frame basis, using cross-view attention to manage deformations between the prior memory state and the current frame. To lock in the historical context, we introduce two critical mechanisms: an auxiliary <em>Memory Loss</em> that forces persistent internalization of the scene, and a <em>Memory Caching</em> strategy that regularizes active weights against catastrophic drift. Our method demonstrates state-of-the-art minute-scale memory persistence in online dynamic human scenes at amortized real-time speed.</p>
               </td>
             </tr>
-            
+
             <tr>
               <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src="images/quark.png" alt="clean-usnob" width="250" height="100">
+                <img src="images/scaling_nvs_full_overview.png" alt="Scaling Transformer-Based Novel View Synthesis overview" style="width:250px;height:auto;">
               </td>
-              <td width="75%" valign="middle">  
+              <td width="75%" valign="middle">
+                <a href="https://scaling3dnvs.github.io/"><span class="papertitle">Scaling Transformer-Based Novel View Synthesis with Token Disentanglement and Synthetic Data</span></a>
+                <br>
+                <a href="https://nithingnair.github.io/">Nithin Gopalakrishnan Nair*</a>, <strong>Srinivas Kaza</strong>*, <a href="https://roxanneluo.github.io/">Xuan Luo</a>, <a href="https://engineering.jhu.edu/faculty/vishal-patel/">Vishal M. Patel</a>, <a href="https://stephenlombardi.github.io/">Stephen Lombardi</a>, <a href="https://jungyeonp.github.io/">Jungyeon Park</a>
+                <br>
+                <em>ICCV</em>, 2025
+                <br>
+                <p>Large transformer-based models have made significant progress in generalizable novel view synthesis (NVS) from sparse input views, generating novel viewpoints without the need for test-time optimization. However, these models are constrained by the limited diversity of publicly available scene datasets, making most real-world (in-the-wild) scenes out-of-distribution. To overcome this, we incorporate synthetic training data generated from diffusion models, which improves generalization across unseen domains. While synthetic data offers scalability, we identify artifacts introduced during data generation as a key bottleneck affecting reconstruction quality. To address this, we propose a token disentanglement process within the transformer architecture, enhancing feature separation and ensuring more effective learning. This refinement not only improves reconstruction quality over standard transformers but also enables scalable training with synthetic data. As a result, our method outperforms existing models on both in-dataset and cross-dataset evaluations, achieving state-of-the-art results across multiple benchmarks while significantly reducing computational costs.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <img src="images/quark.png" alt="Quark neural view synthesis overview" style="width:250px;height:auto;">
+              </td>
+              <td width="75%" valign="middle">
                 <a href="https://quark-3d.github.io/"><span class="papertitle">Quark: Real-time, High-resolution, and General Neural View Synthesis</span></a>
                 <br>
-                <a href="https://www.linkedin.com/in/john-flynn-5766b11/">John Flynn*</a>, <a href="https://broxtronix.github.io/">Michael Broxton*</a>, <a href="http://lmurmann.net/">Lukas Murmann*</a>, <a href="https://chail.github.io/"Lucy Chai</a>, <a href="https://matthewduvall.com/">Matthew DuVall</a>, <a href="http://www0.cs.ucl.ac.uk/staff/C.Godard/">Cl&#233;ment Godard</a>, <a href="https://www.kathrynheal.com/">Kathryn Heal</a>, <strong>Srinivas Kaza</strong>, <a href="https://stephenlombardi.github.io/">Stephen Lombardi</a>, <a href="https://roxanneluo.github.io/">Xuan Luo</a>, <a href="https://scholar.google.com/citations?user=xDYdjOkAAAAJ&hl=en">Supreeth Achar</a>, <a href="https://quark-3d.github.io/#">Kira Prabhu</a>, <a href="https://www.kevinkingo.com/">Tiancheng Sun</a>, <a href="https://quark-3d.github.io/#">Lynn Tsai</a>, <a href="https://www.linkedin.com/in/ryan-overbeck-b3983319">Ryan Overbeck</a>
+                <a href="https://www.linkedin.com/in/john-flynn-5766b11/">John Flynn*</a>, <a href="https://broxtronix.github.io/">Michael Broxton*</a>, <a href="http://lmurmann.net/">Lukas Murmann*</a>, <a href="https://chail.github.io/">Lucy Chai</a>, <a href="https://matthewduvall.com/">Matthew DuVall</a>, <a href="http://www0.cs.ucl.ac.uk/staff/C.Godard/">Cl&#233;ment Godard</a>, <a href="https://www.kathrynheal.com/">Kathryn Heal</a>, <strong>Srinivas Kaza</strong>, <a href="https://stephenlombardi.github.io/">Stephen Lombardi</a>, <a href="https://roxanneluo.github.io/">Xuan Luo</a>, <a href="https://scholar.google.com/citations?user=xDYdjOkAAAAJ&amp;hl=en">Supreeth Achar</a>, <a href="https://quark-3d.github.io/#">Kira Prabhu</a>, <a href="https://www.kevinkingo.com/">Tiancheng Sun</a>, <a href="https://quark-3d.github.io/#">Lynn Tsai</a>, <a href="https://www.linkedin.com/in/ryan-overbeck-b3983319">Ryan Overbeck</a>
                 <br>
-              <br>
-              <em>SIGGRAPH Asia</em>, 2024 &nbsp
-              <br>
-              <p>We present a novel neural algorithm for performing high-quality, high-resolution, real-time novel view synthesis. From a sparse set of input RGB images or videos streams, our network both reconstructs the 3D scene and renders novel views at 1080p resolution at 30fps on an NVIDIA A100. Our feed-forward network generalizes across a wide variety of datasets and scenes and produces state-of-the-art quality for a real-time method. Our quality approaches, and in some cases surpasses the quality of some of the top offline methods. In order to achieve these results we use a novel combination of several key concepts, and tie them together into a cohesive and effective algorithm. We build on previous work that represent the scene using semi-transparent layers and use an iterative learned render-and-refine approach to improve those layers. Instead of flat layers, our method reconstructs layered depth maps (LDMs) that efficiently represent scenes with complex depth and occlusions. The iterative update steps are embedded in a multi-scale, UNet-style architecture to perform as much compute as possible at reduced resolution. Within each update step, to better aggregate the information from multiple input views, we use a specialized Transformer-based network component. This allows the majority of the per-input image processing to be performed in the input image space, as opposed to layer space, further increasing efficiency. Finally, due to the real-time nature of our reconstruction and rendering, we dynamically create and discard the internal 3D geometry for each frame, optimizing the LDM for each view. Taken together, this produces a novel and effective algorithm for view synthesis. Through extensive evaluation, we demonstrate that we achieve state-of-the-art quality at real-time rates.</p>
+                <em>SIGGRAPH Asia</em>, 2024
+                <br>
+                <p>We present a novel neural algorithm for performing high-quality, high-resolution, real-time novel view synthesis. From a sparse set of input RGB images or videos streams, our network both reconstructs the 3D scene and renders novel views at 1080p resolution at 30fps on an NVIDIA A100. Our feed-forward network generalizes across a wide variety of datasets and scenes and produces state-of-the-art quality for a real-time method. Our quality approaches, and in some cases surpasses the quality of some of the top offline methods. In order to achieve these results we use a novel combination of several key concepts, and tie them together into a cohesive and effective algorithm. We build on previous work that represent the scene using semi-transparent layers and use an iterative learned render-and-refine approach to improve those layers. Instead of flat layers, our method reconstructs layered depth maps (LDMs) that efficiently represent scenes with complex depth and occlusions. The iterative update steps are embedded in a multi-scale, UNet-style architecture to perform as much compute as possible at reduced resolution. Within each update step, to better aggregate the information from multiple input views, we use a specialized Transformer-based network component. This allows the majority of the per-input image processing to be performed in the input image space, as opposed to layer space, further increasing efficiency. Finally, due to the real-time nature of our reconstruction and rendering, we dynamically create and discard the internal 3D geometry for each frame, optimizing the LDM for each view. Taken together, this produces a novel and effective algorithm for view synthesis. Through extensive evaluation, we demonstrate that we achieve state-of-the-art quality at real-time rates.</p>
               </td>
             </tr>
-            
+
             <tr>
               <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src="images/db3d_cropped.gif" alt="clean-usnob" width="250" height="150">
+                <img src="images/db3d_cropped.gif" alt="DreamBooth3D subject-driven text-to-3D generation" style="width:250px;height:auto;">
               </td>
               <td width="75%" valign="middle">
                 <a href="https://dreambooth3d.github.io/">
                   <span class="papertitle">DreamBooth3D: Subject-Driven Text-to-3D Generation</span>
                 </a>
                 <br>
-                <a href="https://amitraj93.github.io/">Amit Raj</a>, <strong>Srinivas Kaza</strong>, <a href="https://poolio.github.io/">Ben Poole</a>, <a href="https://m-niemeyer.github.io/">Michael Niemeyer</a>, <a href="https://natanielruiz.github.io/">Nathaniel Ruiz</a>, <a href="https://bmild.github.io/">Ben Mildenhall</a>, <a href="https://scholar.google.com/citations?user=I2qheksAAAAJ">Shiran Zada</a>, <a href="https://kfiraberman.github.io/">Kfir Aberman</a>, <a href="https://people.csail.mit.edu/mrub/"> Michael Rubenstein </a>, <a href="https://jonbarron.info/">Jonathan Barron</a>, <a href="https://people.csail.mit.edu/yzli/">Yuanzhen Li</a>, <a href="https://varunjampani.github.io/">Varun Jampani</a>
+                <a href="https://amitraj93.github.io/">Amit Raj</a>, <strong>Srinivas Kaza</strong>, <a href="https://poolio.github.io/">Ben Poole</a>, <a href="https://m-niemeyer.github.io/">Michael Niemeyer</a>, <a href="https://natanielruiz.github.io/">Nathaniel Ruiz</a>, <a href="https://bmild.github.io/">Ben Mildenhall</a>, <a href="https://scholar.google.com/citations?user=I2qheksAAAAJ">Shiran Zada</a>, <a href="https://kfiraberman.github.io/">Kfir Aberman</a>, <a href="https://people.csail.mit.edu/mrub/">Michael Rubenstein</a>, <a href="https://jonbarron.info/">Jonathan Barron</a>, <a href="https://people.csail.mit.edu/yzli/">Yuanzhen Li</a>, <a href="https://varunjampani.github.io/">Varun Jampani</a>
                 <br>
-                <em>ICCV</em>, 2023 &nbsp
+                <em>ICCV</em>, 2023
                 <br>
                 <p>We present DreamBooth3D, an approach to personalize text-to-3D generative models from as few as 3-6 casually captured images of a subject. Our approach combines recent advances in personalizing text-to-image models (DreamBooth) with text-to-3D generation (DreamFusion). We find that naively combining these methods fails to yield satisfactory subject-specific 3D assets due to personalized text-to-image models overfitting to the input viewpoints of the subject. We overcome this through a 3-stage optimization strategy where we jointly leverage the 3D consistency of neural radiance fields together with the personalization capability of text-to-image models. Our method can produce high-quality, subject-specific 3D assets with text-driven modifications such as novel poses, colors and attributes that are not seen in any of the input images of the subject.</p>
               </td>
             </tr>
-            
+
             <tr>
               <td style="padding:20px;width:25%;vertical-align:middle">
-                <img src="images/sdf.png" alt="clean-usnob" width="250" height="100">
+                <img src="images/sdf.png" alt="Differentiable Volume Rendering using Signed Distance Functions" style="width:250px;height:auto;">
               </td>
               <td width="75%" valign="middle">
                 <a href="https://dspace.mit.edu/bitstream/handle/1721.1/124253/1145123039-MIT.pdf?sequence=1&isAllowed=y">
@@ -133,6 +146,6 @@ different homeomorphism classes in a variety of image-based shape fitting tasks.
           </tbody></table>
         </td>
       </tr>
-    </table>
+    </tbody></table>
   </body>
 </html>
